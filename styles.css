@@ -118,7 +118,7 @@ body {
 }
 
 .download-button.primary {
-    background-color: #111;
+    background-color: #096914;
     color: #fff;
 }
 
@@ -129,6 +129,25 @@ body {
 .download-button.primary:active {
     background-color: #333;
 }
+
+.download-button.tertiary {
+    background-color: transparent;
+    border: 1px solid #096914;
+    color: #096914;
+}
+
+.download-button.tertiary:hover {
+    background-color: #D8D6CE;
+}
+
+.download-button.tertiary:active {
+    background-color: #D8D6CE;
+}   
+
+.download-button.tertiary:focus  { 
+    background-color: #D8D6CE;      
+}
+
 
 .page-label {
     position: fixed;
